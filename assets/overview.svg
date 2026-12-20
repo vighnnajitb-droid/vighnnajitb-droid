@@ -1,15 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="210" viewBox="0 0 410 210" role="img" aria-labelledby="title desc">
-  <title id="title">overview.svg</title>
-  <desc id="desc">Holographic developer profile graphic in a dark glass and iridescent color system.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090B12"/><stop offset="0.55" stop-color="#202536"/><stop offset="1" stop-color="#252C38"/></linearGradient>
-    <linearGradient id="prism" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75DCEB"/><stop offset="0.48" stop-color="#B8A6FF"/><stop offset="1" stop-color="#F0A9D2"/></linearGradient>
-    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A9E6C5"/><stop offset="1" stop-color="#75DCEB"/></linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-
-  </defs>
-  <rect width="410" height="210" rx="24" fill="url(#bg)"/>
-<path d="M0 170 C94.3 105 147.6 230 254.2 152 S352.6 85 410 138" fill="none" stroke="url(#prism)" stroke-opacity=".25" stroke-width="2"/>
-<path d="M0 34H410 M0 176H410" stroke="#A8B7C9" stroke-opacity=".12"/>
-<text x="32" y="27" fill="#A8B7C9" opacity=".78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">PROFILE SNAPSHOT</text><text x="26" y="76" fill="#F3F5FA" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700">OPEN SYSTEMS</text><text x="26" y="108" fill="#A8B7C9" font-family="Inter, Arial, sans-serif" font-size="14">Hackathon prototypes · research-led builds</text><rect x="26" y="137" width="86" height="28" rx="14" fill="mint" fill-opacity=".14" stroke="mint" stroke-opacity=".75"/><text x="40" y="156" fill="#F3F5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">PYTHON</text><rect x="122" y="137" width="86" height="28" rx="14" fill="url(#prism)" fill-opacity=".14" stroke="url(#prism)" stroke-opacity=".75"/><text x="136" y="156" fill="#F3F5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">FASTAPI</text><rect x="218" y="137" width="70" height="28" rx="14" fill="rose" fill-opacity=".14" stroke="rose" stroke-opacity=".75"/><text x="232" y="156" fill="#F3F5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">DATA</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" role="img" aria-labelledby="title desc">
+<title id="title">At a glance</title><desc id="desc">A concise developer identity card.</desc>
+<defs><linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#190D12"/><stop offset="1" stop-color="#35151F"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#762F43"/><stop offset=".5" stop-color="#E5B9B4"/><stop offset="1" stop-color="#762F43"/></linearGradient></defs><rect width="520" height="220" rx="18" fill="url(#wine)"/><path d="M32 38H488" stroke="#B8ADB0" stroke-opacity=".28"/><path d="M32 192H488" stroke="#B8ADB0" stroke-opacity=".18"/><text x="34" y="26" fill="#B8ADB0" font-family="Georgia,serif" font-size="11" letter-spacing="2">PROFILE / AT A GLANCE</text><text x="30" y="82" fill="#F4EDE7" font-family="Georgia,serif" font-size="30" font-weight="700">Systems with a point of view.</text><text x="30" y="119" fill="#B8ADB0" font-family="Arial,sans-serif" font-size="14">Hackathon prototypes · research-led builds</text><path d="M30 148H490" stroke="#A65D70" stroke-opacity=".5"/><text x="30" y="181" fill="#E5B9B4" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">AI  ·  DATA  ·  BACKEND  ·  PRODUCT</text></svg>
